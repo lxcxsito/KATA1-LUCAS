@@ -1,0 +1,1 @@
+Ejercicio Kata-1 , basada en generar una función que a través de una string que insertemos, deberemos aplicar una logica que calcule la cantidad de vocales que contiene cierta string.
